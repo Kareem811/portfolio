@@ -1,0 +1,672 @@
+{
+  "profile": {
+    "id": 1,
+    "name": {
+      "en": "Kareem Ahmed El-Tayeb",
+      "ar": "كريم أحمد الطيب"
+    },
+    "title": {
+      "en": "Senior Frontend Developer",
+      "ar": "مطوّر واجهات أمامية أول"
+    },
+    "tagline": {
+      "en": "Architecting high-performance web apps across banking, e-commerce & tourism.",
+      "ar": "أبني تطبيقات ويب عالية الأداء في قطاعات البنوك والتجارة الإلكترونية والسياحة."
+    },
+    "summary": {
+      "en": "Senior Frontend Developer with 6+ years of experience architecting and shipping high-performance web applications across banking, e-commerce, and tourism sectors. Specialised in React, Next.js, and Laravel, with a strong eye for clean code, responsive design, and user-centric interfaces. Holds a Business Information Systems degree, enabling a rare ability to translate complex business requirements directly into scalable technical solutions.",
+      "ar": "مطوّر واجهات أمامية أول بخبرة تتجاوز 6 سنوات في تصميم وبناء تطبيقات ويب عالية الأداء عبر قطاعات البنوك والتجارة الإلكترونية والسياحة. متخصص في React و Next.js و Laravel، مع اهتمام كبير بنظافة الكود والتصميم المتجاوب والواجهات المتمحورة حول المستخدم. حاصل على شهادة في نظم المعلومات الإدارية، ما يمنحني قدرة نادرة على ترجمة متطلبات الأعمال المعقّدة إلى حلول تقنية قابلة للتوسّع."
+    },
+    "email": "kareem2000090@gmail.com",
+    "phone": "+20 101 786 6053",
+    "location": {
+      "en": "Cairo, Egypt",
+      "ar": "القاهرة، مصر"
+    },
+    "github": "https://github.com/Kareem811",
+    "githubLabel": "github.com/Kareem811",
+    "linkedin": "https://www.linkedin.com/in/kareem-el-tayeb-b4979a30a",
+    "linkedinLabel": "LinkedIn",
+    "photo": "",
+    "yearsExperience": 6,
+    "resumeUrl": ""
+  },
+  "stats": [
+    {
+      "id": "1",
+      "value": "6+",
+      "label": {
+        "en": "Years experience",
+        "ar": "سنوات خبرة"
+      }
+    },
+    {
+      "id": "2",
+      "value": "9+",
+      "label": {
+        "en": "Shipped projects",
+        "ar": "مشاريع منجزة"
+      }
+    },
+    {
+      "id": "3",
+      "value": "300+",
+      "label": {
+        "en": "Students trained",
+        "ar": "متدرّب"
+      }
+    },
+    {
+      "id": "4",
+      "value": "100+",
+      "label": {
+        "en": "Training sessions",
+        "ar": "جلسة تدريبية"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "id": "1",
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهة الأمامية"
+      },
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript (ES6+)",
+        "React.js",
+        "Redux",
+        "Next.js",
+        "Vue.js",
+        "Bootstrap",
+        "Tailwind CSS",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "2",
+      "category": {
+        "en": "Backend",
+        "ar": "الواجهة الخلفية"
+      },
+      "items": [
+        "PHP",
+        "Laravel",
+        "WordPress (themes & plugins)",
+        "REST API design"
+      ]
+    },
+    {
+      "id": "3",
+      "category": {
+        "en": "Database",
+        "ar": "قواعد البيانات"
+      },
+      "items": [
+        "MySQL",
+        "SQL Server",
+        "Schema design",
+        "Query optimisation"
+      ]
+    },
+    {
+      "id": "4",
+      "category": {
+        "en": "Tools & Practices",
+        "ar": "الأدوات والمنهجيات"
+      },
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Agile / Scrum"
+      ]
+    },
+    {
+      "id": "5",
+      "category": {
+        "en": "Soft Skills",
+        "ar": "المهارات الشخصية"
+      },
+      "items": [
+        "Technical Mentorship",
+        "Problem Solving",
+        "Communication",
+        "Time Management"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "role": {
+        "en": "Senior Frontend Developer",
+        "ar": "مطوّر واجهات أمامية أول"
+      },
+      "company": "Arab African International Bank (AAIB)",
+      "companyAr": "البنك العربي الأفريقي الدولي",
+      "location": {
+        "en": "Cairo, Egypt",
+        "ar": "القاهرة، مصر"
+      },
+      "period": "2025 — Present",
+      "periodAr": "2025 — حتى الآن",
+      "current": true,
+      "bullets": [
+        {
+          "en": "Build and maintain dynamic public-facing websites and internal banking portals within an Agile squad.",
+          "ar": "بناء وصيانة مواقع عامة ديناميكية وبوابات بنكية داخلية ضمن فريق Agile."
+        },
+        {
+          "en": "Develop custom CMS solutions tailored to bank-specific content workflows.",
+          "ar": "تطوير حلول CMS مخصّصة تتوافق مع تدفّقات محتوى البنك."
+        },
+        {
+          "en": "Champion responsive design best practices, improving mobile usability across key customer touchpoints.",
+          "ar": "تبنّي أفضل ممارسات التصميم المتجاوب وتحسين تجربة الهاتف عبر نقاط التواصل الرئيسية مع العملاء."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "role": {
+        "en": "Full Stack Developer",
+        "ar": "مطوّر متكامل (Full Stack)"
+      },
+      "company": "City Squares",
+      "companyAr": "City Squares",
+      "location": {
+        "en": "Cairo, Egypt",
+        "ar": "القاهرة، مصر"
+      },
+      "period": "2024 — 2025",
+      "periodAr": "2024 — 2025",
+      "current": false,
+      "bullets": [
+        {
+          "en": "Led end-to-end development of client websites using Laravel, WordPress, and modern frontend frameworks.",
+          "ar": "قيادة التطوير الكامل لمواقع العملاء باستخدام Laravel و WordPress وأطر العمل الحديثة للواجهة الأمامية."
+        },
+        {
+          "en": "Architected scalable applications aligned with each client's business model and growth roadmap.",
+          "ar": "تصميم تطبيقات قابلة للتوسّع تتماشى مع نموذج عمل كل عميل وخطة نموّه."
+        },
+        {
+          "en": "Collaborated with designers and marketers to deliver cohesive digital products on schedule.",
+          "ar": "التعاون مع المصمّمين والمسوّقين لتسليم منتجات رقمية متكاملة في الموعد المحدّد."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "role": {
+        "en": "Full Stack Developer & Technical Trainer",
+        "ar": "مطوّر متكامل ومدرّب تقني"
+      },
+      "company": "AMIT Learning",
+      "companyAr": "AMIT Learning",
+      "location": {
+        "en": "Cairo, Egypt",
+        "ar": "القاهرة، مصر"
+      },
+      "period": "May 2023 — 2024",
+      "periodAr": "مايو 2023 — 2024",
+      "current": false,
+      "bullets": [
+        {
+          "en": "Contributed to designing and deploying an internal CRM system that streamlined business operations.",
+          "ar": "المساهمة في تصميم وإطلاق نظام CRM داخلي بسّط العمليات التشغيلية."
+        },
+        {
+          "en": "Delivered 100+ training sessions in partnership with ODC, EFE, Creativa, Code Academy (Oman), and DEPI.",
+          "ar": "تقديم أكثر من 100 جلسة تدريبية بالشراكة مع ODC و EFE و Creativa و Code Academy (عُمان) و DEPI."
+        },
+        {
+          "en": "Authored full stack curricula covering React, Next.js, Laravel, and SQL.",
+          "ar": "إعداد مناهج Full Stack تغطّي React و Next.js و Laravel و SQL."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "role": {
+        "en": "Full Stack Instructor (Part-Time)",
+        "ar": "محاضر Full Stack (دوام جزئي)"
+      },
+      "company": "MEC Academy / Optical Soft / EFE Egypt / Code Academy Oman / IT Sharks / ODC",
+      "companyAr": "MEC Academy / Optical Soft / EFE Egypt / Code Academy Oman / IT Sharks / ODC",
+      "location": {
+        "en": "Cairo, Egypt & Muscat, Oman",
+        "ar": "القاهرة، مصر ومسقط، عُمان"
+      },
+      "period": "2022 — 2024",
+      "periodAr": "2022 — 2024",
+      "current": false,
+      "bullets": [
+        {
+          "en": "Trained 200+ students across 6 institutions in HTML, CSS, JavaScript, React, PHP, Laravel, and C++.",
+          "ar": "تدريب أكثر من 200 طالب في 6 مؤسسات على HTML و CSS و JavaScript و React و PHP و Laravel و C++."
+        },
+        {
+          "en": "Adapted lesson plans to diverse skill levels; guided students from zero to shipping independent projects.",
+          "ar": "تكييف الخطط الدراسية مع المستويات المختلفة، وقيادة الطلاب من الصفر إلى إطلاق مشاريع مستقلّة."
+        },
+        {
+          "en": "Taught game development using C++ and SFML at Orange Digital Center.",
+          "ar": "تدريس تطوير الألعاب باستخدام C++ و SFML في Orange Digital Center."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "role": {
+        "en": "Freelance Full Stack Developer",
+        "ar": "مطوّر متكامل (عمل حر)"
+      },
+      "company": "Self-Employed",
+      "companyAr": "عمل حر",
+      "location": {
+        "en": "Remote",
+        "ar": "عن بُعد"
+      },
+      "period": "2018 — 2020",
+      "periodAr": "2018 — 2020",
+      "current": false,
+      "bullets": [
+        {
+          "en": "Delivered high-performance web applications for local and international clients (JFC Glory, Greatness of Egypt, EgyTourism, Vekto).",
+          "ar": "تسليم تطبيقات ويب عالية الأداء لعملاء محليين ودوليين (JFC Glory و Greatness of Egypt و EgyTourism و Vekto)."
+        },
+        {
+          "en": "Designed and implemented custom e-commerce, tourism, and consulting platforms from scratch.",
+          "ar": "تصميم وبناء منصّات مخصّصة للتجارة الإلكترونية والسياحة والاستشارات من الصفر."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "slug": "bayt-al-muslimin-v2",
+      "title": "Bayt Al-Muslimin v2",
+      "year": 2025,
+      "category": {
+        "en": "Islamic Platform",
+        "ar": "منصة إسلامية"
+      },
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://bayt-al-muslimin-v2.vercel.app",
+      "featured": true,
+      "description": {
+        "en": "A full architectural overhaul of the Islamic platform, rebuilt on Next.js + TypeScript for SEO, performance, and type safety.",
+        "ar": "إعادة بناء معماري كامل للمنصّة الإسلامية باستخدام Next.js و TypeScript لتحسين الـ SEO والأداء وأمان الأنواع."
+      },
+      "longDescription": {
+        "en": "Bayt Al-Muslimin v2 is the second generation of a comprehensive Islamic platform that brings Quran recitations, Hadith collections, and Tafsir together in one fast, accessible experience. The project began as a full architectural overhaul: I migrated the entire codebase from React to the Next.js App Router with TypeScript end-to-end, restructuring data fetching, routing, and rendering to take advantage of server components and static generation. The result is dramatically improved SEO (server-rendered, crawlable content), faster initial loads, and a type-safe codebase that is far easier to extend. The UI was redesigned around clarity and readability — generous typography for Arabic script, distraction-free reading views, and a responsive layout that works equally well on phones and desktops.",
+        "ar": "بيت المسلمين v2 هو الجيل الثاني من منصّة إسلامية شاملة تجمع تلاوات القرآن ومجموعات الأحاديث والتفسير في تجربة واحدة سريعة وسهلة الوصول. بدأ المشروع كإعادة بناء معماري كامل: نقلتُ الكود بالكامل من React إلى Next.js App Router مع استخدام TypeScript من البداية للنهاية، وأعدتُ هيكلة جلب البيانات والتوجيه والعرض للاستفادة من مكوّنات الخادم والتوليد الثابت. والنتيجة تحسّن كبير في الـ SEO ومحتوى قابل للأرشفة وتحميل أوّلي أسرع وقاعدة كود آمنة الأنواع وأسهل في التوسّع. أُعيد تصميم الواجهة حول الوضوح وسهولة القراءة، بخطوط عربية مريحة وواجهات قراءة خالية من التشتيت وتخطيط متجاوب يعمل بكفاءة على الهواتف والحواسيب."
+      },
+      "highlights": [
+        {
+          "en": "Migrated React → Next.js App Router with full TypeScript",
+          "ar": "الانتقال من React إلى Next.js App Router مع TypeScript بالكامل"
+        },
+        {
+          "en": "Server-rendered content for strong SEO",
+          "ar": "محتوى يُعرض من الخادم لتحسين الـ SEO"
+        },
+        {
+          "en": "Readability-first Arabic typography & reading views",
+          "ar": "خطوط عربية وواجهات قراءة تُعطي الأولوية للوضوح"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "slug": "golden-pharaoh-tours",
+      "title": "Golden Pharaoh Tours",
+      "year": 2025,
+      "category": {
+        "en": "Tourism Platform",
+        "ar": "منصة سياحية"
+      },
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "i18n"
+      ],
+      "url": "https://golden-pharoah.vercel.app/en",
+      "featured": true,
+      "description": {
+        "en": "A fully bilingual (EN/AR) tourism platform for an Egyptian tour company, featuring curated travel packages, a photo gallery, and a contact system.",
+        "ar": "منصّة سياحية ثنائية اللغة (عربي/إنجليزي) لشركة سياحة مصرية، تضمّ باقات سفر مختارة ومعرض صور ونظام تواصل."
+      },
+      "longDescription": {
+        "en": "Golden Pharaoh Tours is a marketing and booking-oriented platform built for an Egyptian travel company that serves an international audience. The defining requirement was true bilingual support: the entire site works seamlessly in both English and Arabic, including full right-to-left layout switching, localized content, and language-aware routing built on the Next.js App Router. Visitors browse curated travel packages with rich imagery, explore an immersive photo gallery of destinations, and reach out through an integrated contact system. I focused heavily on performance and presentation — optimized images, smooth transitions, and a layout that makes Egypt's destinations feel premium and trustworthy. Internationalisation (i18n) was architected from the ground up rather than bolted on, so adding new languages or content stays straightforward.",
+        "ar": "Golden Pharaoh Tours منصّة تسويقية وحجوزات بُنيت لشركة سياحة مصرية تخدم جمهورًا دوليًا. كان المتطلّب الأبرز هو الدعم الكامل لِلُّغتين: يعمل الموقع بالكامل بالإنجليزية والعربية بسلاسة، بما في ذلك التبديل الكامل لاتجاه الكتابة من اليمين إلى اليسار والمحتوى المترجم والتوجيه المدرك للّغة المبني على Next.js App Router. يتصفّح الزوار باقات سفر مختارة بصور غنية، ويستكشفون معرض صور غامرًا للوجهات، ويتواصلون عبر نظام تواصل متكامل. ركّزتُ بشدّة على الأداء والعرض، بصور محسّنة وانتقالات سلسة وتخطيط يُبرز وجهات مصر بشكل راقٍ وموثوق. صُمّمت ميزة تعدّد اللغات (i18n) من الأساس بدلًا من إضافتها لاحقًا، ما يجعل إضافة لغات أو محتوى جديد أمرًا سهلًا."
+      },
+      "highlights": [
+        {
+          "en": "End-to-end EN/AR with full RTL support",
+          "ar": "دعم كامل للعربية والإنجليزية مع اتجاه RTL"
+        },
+        {
+          "en": "Curated packages, gallery & contact system",
+          "ar": "باقات مختارة ومعرض صور ونظام تواصل"
+        },
+        {
+          "en": "i18n architected from the ground up",
+          "ar": "بنية تعدّد لغات مصمّمة من الأساس"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "egytourism-v2",
+      "title": "EgyTourism v2",
+      "year": 2025,
+      "category": {
+        "en": "Digital Museum",
+        "ar": "متحف رقمي"
+      },
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://egy-tourism-v2.vercel.app",
+      "featured": true,
+      "description": {
+        "en": "A digital museum platform exploring Pharaonic, Islamic, and Coptic Egyptian civilisation — rebuilt from scratch on Next.js for SEO, performance, and a richer experience.",
+        "ar": "منصّة متحف رقمي تستكشف الحضارة المصرية الفرعونية والإسلامية والقبطية، أُعيد بناؤها من الصفر باستخدام Next.js لتحسين الـ SEO والأداء وإثراء التجربة."
+      },
+      "longDescription": {
+        "en": "EgyTourism v2 is a digital museum experience that takes visitors on a journey through three great eras of Egyptian civilisation — Pharaonic, Islamic, and Coptic. The platform was rebuilt entirely from scratch on Next.js, replacing an older implementation to gain modern rendering, far better SEO, and a faster, smoother browsing experience. Content is organised so each civilisation has its own richly presented section, encouraging exploration while keeping navigation intuitive. I paid particular attention to visual storytelling: large imagery, clear hierarchy, and a calm reading rhythm that lets the artifacts and history take centre stage. Under the hood, TypeScript and a component-driven architecture keep the codebase maintainable and ready for future expansion.",
+        "ar": "EgyTourism v2 تجربة متحف رقمي تأخذ الزوار في رحلة عبر ثلاث حقب عظيمة من الحضارة المصرية: الفرعونية والإسلامية والقبطية. أُعيد بناء المنصّة بالكامل من الصفر باستخدام Next.js لتحلّ محلّ نسخة أقدم، بهدف الحصول على عرض حديث وتحسين كبير في الـ SEO وتجربة تصفّح أسرع وأكثر سلاسة. نُظّم المحتوى بحيث يكون لكلّ حضارة قسمها الغنيّ الخاص، ما يشجّع على الاستكشاف مع إبقاء التنقّل بديهيًا. أوليتُ اهتمامًا خاصًا للسرد البصري: صور كبيرة وتسلسل واضح وإيقاع قراءة هادئ يجعل القطع الأثرية والتاريخ في صدارة المشهد. وفي العمق، يحافظ TypeScript والبنية المعتمدة على المكوّنات على قاعدة كود قابلة للصيانة وجاهزة للتوسّع."
+      },
+      "highlights": [
+        {
+          "en": "Three eras: Pharaonic, Islamic, Coptic",
+          "ar": "ثلاث حقب: الفرعونية والإسلامية والقبطية"
+        },
+        {
+          "en": "Rebuilt from scratch for SEO & speed",
+          "ar": "أُعيد بناؤها من الصفر للأداء والـ SEO"
+        },
+        {
+          "en": "Visual-storytelling-first design",
+          "ar": "تصميم يُعطي الأولوية للسرد البصري"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "smart-kids",
+      "title": "Smart Kids",
+      "year": 2025,
+      "category": {
+        "en": "EdTech / Games",
+        "ar": "تعليم وألعاب"
+      },
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://smart-kids-beryl.vercel.app",
+      "featured": true,
+      "description": {
+        "en": "An ad-free educational gaming platform for children aged 3–10, with adaptive math and logic games and user authentication.",
+        "ar": "منصّة ألعاب تعليمية خالية من الإعلانات للأطفال من 3 إلى 10 سنوات، بألعاب رياضيات ومنطق متكيّفة ونظام تسجيل دخول."
+      },
+      "longDescription": {
+        "en": "Smart Kids is a safe, ad-free learning playground designed for children between 3 and 10 years old. The platform offers a growing set of adaptive games — Numbers, Operations, and Memory — that adjust difficulty as a child improves, keeping the experience challenging but never frustrating. Because it targets young children, two principles drove every decision: safety and simplicity. There are zero ads and no external distractions, large friendly touch targets, bright readable visuals, and a flow a child can follow with minimal adult help. User authentication lets progress be saved per profile, so parents can track how their child is doing across sessions. Built with Next.js and TypeScript, the game logic is modular, making it easy to add new game types over time.",
+        "ar": "Smart Kids ساحة تعلّم آمنة وخالية من الإعلانات مصمّمة للأطفال بين 3 و10 سنوات. تقدّم المنصّة مجموعة متنامية من الألعاب المتكيّفة — الأرقام والعمليات والذاكرة — تتكيّف صعوبتها مع تحسّن الطفل، لتبقى التجربة محفّزة دون إحباط. ولأنها موجّهة للأطفال الصغار، قاد مبدآن كلّ قرار: الأمان والبساطة. لا توجد أيّ إعلانات أو مشتّتات خارجية، مع أزرار لمس كبيرة وودودة وعناصر بصرية مشرقة وواضحة وتدفّق يستطيع الطفل اتّباعه بأقلّ مساعدة. يتيح نظام تسجيل الدخول حفظ التقدّم لكلّ ملف، ليتمكّن الأهل من متابعة مستوى أطفالهم عبر الجلسات. بُنيت المنصّة بـ Next.js و TypeScript بمنطق ألعاب معياري يسهّل إضافة أنواع جديدة مع الوقت."
+      },
+      "highlights": [
+        {
+          "en": "100% ad-free & child-safe",
+          "ar": "خالية تمامًا من الإعلانات وآمنة للأطفال"
+        },
+        {
+          "en": "Adaptive difficulty: Numbers, Operations, Memory",
+          "ar": "صعوبة متكيّفة: الأرقام والعمليات والذاكرة"
+        },
+        {
+          "en": "Per-profile progress with authentication",
+          "ar": "حفظ التقدّم لكلّ ملف مع تسجيل دخول"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "bayt-al-muslimin-v1",
+      "title": "Bayt Al-Muslimin v1",
+      "year": 2024,
+      "category": {
+        "en": "Islamic Platform",
+        "ar": "منصة إسلامية"
+      },
+      "tech": [
+        "React.js"
+      ],
+      "url": "",
+      "featured": false,
+      "description": {
+        "en": "An Islamic platform featuring Quran recitations, Hadith collections, and Tafsir — the foundation that later evolved into v2.",
+        "ar": "منصّة إسلامية تضمّ تلاوات القرآن ومجموعات الأحاديث والتفسير — الأساس الذي تطوّر لاحقًا إلى النسخة الثانية."
+      },
+      "longDescription": {
+        "en": "The first version of Bayt Al-Muslimin established the core idea: a single, clean home for Quran recitations, Hadith collections, and Tafsir. Built with React.js, it focused on getting the content model and reading experience right — organising large bodies of religious text in a way that's easy to navigate and pleasant to read. The lessons learned here directly shaped the v2 rewrite, where the same vision was re-engineered on Next.js and TypeScript for better SEO, performance, and maintainability.",
+        "ar": "أرست النسخة الأولى من بيت المسلمين الفكرة الأساسية: بيت واحد ونظيف لتلاوات القرآن ومجموعات الأحاديث والتفسير. بُنيت بـ React.js وركّزت على ضبط نموذج المحتوى وتجربة القراءة — تنظيم كمّ كبير من النصوص الدينية بطريقة سهلة التنقّل ومريحة للقراءة. وقد شكّلت الدروس المستفادة هنا إعادة بناء النسخة الثانية مباشرةً، حيث أُعيدت هندسة الرؤية نفسها على Next.js و TypeScript لتحسين الـ SEO والأداء وقابلية الصيانة."
+      },
+      "highlights": [
+        {
+          "en": "Quran, Hadith & Tafsir in one place",
+          "ar": "القرآن والحديث والتفسير في مكان واحد"
+        },
+        {
+          "en": "Defined the content model for v2",
+          "ar": "حدّد نموذج المحتوى للنسخة الثانية"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "vekto",
+      "title": "Vekto",
+      "year": 2025,
+      "category": {
+        "en": "E-commerce",
+        "ar": "تجارة إلكترونية"
+      },
+      "tech": [
+        "Laravel",
+        "MySQL"
+      ],
+      "url": "",
+      "featured": false,
+      "description": {
+        "en": "A full-featured e-commerce system for managing products, orders, and payments, with a custom admin panel.",
+        "ar": "نظام تجارة إلكترونية متكامل لإدارة المنتجات والطلبات والمدفوعات، مع لوحة تحكّم مخصّصة."
+      },
+      "longDescription": {
+        "en": "Vekto is a complete e-commerce system built on Laravel and MySQL. It covers the full commerce lifecycle — product catalogue management, order processing, and payment handling — backed by a custom-built admin panel that gives the store owner full control without touching code. The data model and queries were designed for reliability and performance, with clean separation between the storefront and the administrative back office.",
+        "ar": "Vekto نظام تجارة إلكترونية متكامل مبني على Laravel و MySQL. يغطّي دورة التجارة الكاملة — إدارة كتالوج المنتجات ومعالجة الطلبات والتعامل مع المدفوعات — مدعومًا بلوحة تحكّم مخصّصة تمنح صاحب المتجر تحكّمًا كاملًا دون لمس الكود. صُمّم نموذج البيانات والاستعلامات لتحقيق الموثوقية والأداء، مع فصل واضح بين واجهة المتجر والمكتب الإداري الخلفي."
+      },
+      "highlights": [
+        {
+          "en": "Products, orders & payments",
+          "ar": "المنتجات والطلبات والمدفوعات"
+        },
+        {
+          "en": "Custom admin panel",
+          "ar": "لوحة تحكّم مخصّصة"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "selling",
+      "title": "Selling",
+      "year": 2025,
+      "category": {
+        "en": "E-commerce",
+        "ar": "تجارة إلكترونية"
+      },
+      "tech": [
+        "React.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "url": "",
+      "featured": false,
+      "description": {
+        "en": "A lightweight clothing e-commerce platform with cart functionality and a clean, focused UX.",
+        "ar": "منصّة تجارة إلكترونية خفيفة لبيع الملابس مع سلّة مشتريات وتجربة استخدام نظيفة ومركّزة."
+      },
+      "longDescription": {
+        "en": "Selling is a lightweight clothing store focused on doing the essentials really well. A React.js frontend talks to a Laravel + MySQL backend to deliver fast product browsing and a smooth cart experience. The emphasis was on a clean, uncluttered UX — quick to load, easy to navigate, and friendly on mobile — proving that a small, well-built store can feel just as polished as a large one.",
+        "ar": "Selling متجر ملابس خفيف يركّز على إتقان الأساسيات. تتواصل واجهة React.js مع خلفية Laravel و MySQL لتقديم تصفّح سريع للمنتجات وتجربة سلّة سلسة. كان التركيز على تجربة استخدام نظيفة وخالية من الفوضى — سريعة التحميل وسهلة التنقّل ومريحة على الهاتف — لإثبات أنّ متجرًا صغيرًا ومبنيًّا بإتقان يمكن أن يبدو راقيًا كأيّ متجر كبير."
+      },
+      "highlights": [
+        {
+          "en": "React + Laravel + MySQL stack",
+          "ar": "حزمة React و Laravel و MySQL"
+        },
+        {
+          "en": "Clean, mobile-friendly cart UX",
+          "ar": "تجربة سلّة نظيفة ومتجاوبة"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "crm-dashboard",
+      "title": "CRM Dashboard",
+      "year": 2024,
+      "category": {
+        "en": "Enterprise Tool",
+        "ar": "أداة مؤسسية"
+      },
+      "tech": [
+        "React.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "url": "",
+      "featured": false,
+      "description": {
+        "en": "An enterprise ticketing and file-management system with role-based access control.",
+        "ar": "نظام مؤسسي لإدارة التذاكر والملفات مع تحكّم في الصلاحيات حسب الأدوار."
+      },
+      "longDescription": {
+        "en": "This CRM Dashboard is an internal enterprise tool combining a ticketing system with structured file management. Built with a React.js frontend and a Laravel + MySQL backend, its standout feature is role-based access control: different user roles see and do only what their permissions allow, keeping sensitive operations and files secure. The dashboard streamlines day-to-day operations — creating and tracking tickets, organising files, and managing users — in one coherent interface.",
+        "ar": "لوحة CRM هذه أداة مؤسسية داخلية تجمع بين نظام تذاكر وإدارة منظّمة للملفات. بُنيت بواجهة React.js وخلفية Laravel و MySQL، وميزتها البارزة هي التحكّم في الصلاحيات حسب الأدوار: يرى كلّ دور ويفعل ما تسمح به صلاحياته فقط، ما يحافظ على أمان العمليات والملفات الحسّاسة. تبسّط اللوحة العمليات اليومية — إنشاء التذاكر وتتبّعها وتنظيم الملفات وإدارة المستخدمين — في واجهة واحدة متماسكة."
+      },
+      "highlights": [
+        {
+          "en": "Ticketing + file management",
+          "ar": "نظام تذاكر وإدارة ملفات"
+        },
+        {
+          "en": "Role-based access control",
+          "ar": "تحكّم في الصلاحيات حسب الأدوار"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "greatness-of-egypt",
+      "title": "Greatness of Egypt / EgyTourism",
+      "year": 2024,
+      "category": {
+        "en": "Tourism Platform",
+        "ar": "منصة سياحية"
+      },
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+      ],
+      "url": "",
+      "featured": false,
+      "description": {
+        "en": "Tourism websites offering multi-destination travel packages and museum-visit planning with user subscriptions.",
+        "ar": "مواقع سياحية تقدّم باقات سفر متعدّدة الوجهات وتخطيط زيارات المتاحف مع اشتراكات للمستخدمين."
+      },
+      "longDescription": {
+        "en": "Greatness of Egypt and the original EgyTourism were tourism websites built during my freelance years using a classic HTML, CSS, JavaScript, PHP, and MySQL stack. They offered multi-destination travel packages and museum-visit planning, with a user subscription system to keep travellers engaged. These projects laid the groundwork — both in domain knowledge and in user expectations — for the modern Next.js rebuilds (EgyTourism v2) that followed.",
+        "ar": "كان Greatness of Egypt و EgyTourism الأصلي موقعين سياحيين بُنيا خلال سنوات العمل الحر باستخدام حزمة كلاسيكية من HTML و CSS و JavaScript و PHP و MySQL. قدّما باقات سفر متعدّدة الوجهات وتخطيطًا لزيارات المتاحف، مع نظام اشتراك للمستخدمين لإبقاء المسافرين متفاعلين. مهّدت هذه المشاريع الطريق — في المعرفة بالمجال وتوقّعات المستخدمين معًا — لإعادة البناء الحديثة بـ Next.js (مثل EgyTourism v2) التي تلتها."
+      },
+      "highlights": [
+        {
+          "en": "Multi-destination travel packages",
+          "ar": "باقات سفر متعدّدة الوجهات"
+        },
+        {
+          "en": "Museum planning & user subscriptions",
+          "ar": "تخطيط المتاحف واشتراكات المستخدمين"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "1",
+      "degree": {
+        "en": "Bachelor of Commerce & Business Administration — Business Information Systems (BIS)",
+        "ar": "بكالوريوس التجارة وإدارة الأعمال — نظم المعلومات الإدارية (BIS)"
+      },
+      "school": {
+        "en": "Helwan University",
+        "ar": "جامعة حلوان"
+      },
+      "period": "2018 — 2022",
+      "details": {
+        "en": "GPA: 3.00 / 4.00 (Very Good) · Graduation Project: A+",
+        "ar": "المعدّل التراكمي: 3.00 / 4.00 (جيد جدًا) · مشروع التخرّج: A+"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "id": "1",
+      "name": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "level": {
+        "en": "Native",
+        "ar": "اللغة الأم"
+      },
+      "value": 100
+    },
+    {
+      "id": "2",
+      "name": {
+        "en": "English",
+        "ar": "الإنجليزية"
+      },
+      "level": {
+        "en": "Professional working proficiency",
+        "ar": "إتقان مهني للعمل"
+      },
+      "value": 85
+    }
+  ],
+  "misc": {
+    "military": {
+      "en": "Exempt",
+      "ar": "معفى"
+    }
+  }
+}
