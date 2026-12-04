@@ -92,6 +92,10 @@
         "ar": "الواجهة الخلفية"
       },
       "items": [
+        "Nodejs",
+        "Expressjs",
+        "MongoDB",
+        "Mongoose",
         "PHP",
         "Laravel",
         "WordPress (themes & plugins)",
@@ -104,12 +108,7 @@
         "en": "Database",
         "ar": "قواعد البيانات"
       },
-      "items": [
-        "MySQL",
-        "SQL Server",
-        "Schema design",
-        "Query optimisation"
-      ]
+      "items": ["MongoDB", "MySQL", "SQL Server", "Schema design", "Query optimisation"]
     },
     {
       "id": "4",
@@ -117,12 +116,7 @@
         "en": "Tools & Practices",
         "ar": "الأدوات والمنهجيات"
       },
-      "items": [
-        "Git",
-        "GitHub",
-        "VS Code",
-        "Agile / Scrum"
-      ]
+      "items": ["Git", "GitHub", "VS Code", "Agile / Scrum"]
     },
     {
       "id": "5",
@@ -130,12 +124,7 @@
         "en": "Soft Skills",
         "ar": "المهارات الشخصية"
       },
-      "items": [
-        "Technical Mentorship",
-        "Problem Solving",
-        "Communication",
-        "Time Management"
-      ]
+      "items": ["Technical Mentorship", "Problem Solving", "Communication", "Time Management"]
     }
   ],
   "experience": [
@@ -296,11 +285,7 @@
         "en": "Islamic Platform",
         "ar": "منصة إسلامية"
       },
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
       "url": "https://bayt-al-muslimin-v2.vercel.app",
       "featured": true,
       "description": {
@@ -335,12 +320,7 @@
         "en": "Tourism Platform",
         "ar": "منصة سياحية"
       },
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "i18n"
-      ],
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS", "i18n"],
       "url": "https://golden-pharoah.vercel.app/en",
       "featured": true,
       "description": {
@@ -375,11 +355,7 @@
         "en": "Digital Museum",
         "ar": "متحف رقمي"
       },
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
       "url": "https://egy-tourism-v2.vercel.app",
       "featured": true,
       "description": {
@@ -414,11 +390,7 @@
         "en": "EdTech / Games",
         "ar": "تعليم وألعاب"
       },
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS"
-      ],
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
       "url": "https://smart-kids-beryl.vercel.app",
       "featured": true,
       "description": {
@@ -453,9 +425,7 @@
         "en": "Islamic Platform",
         "ar": "منصة إسلامية"
       },
-      "tech": [
-        "React.js"
-      ],
+      "tech": ["React.js"],
       "url": "",
       "featured": false,
       "description": {
@@ -486,10 +456,7 @@
         "en": "E-commerce",
         "ar": "تجارة إلكترونية"
       },
-      "tech": [
-        "Laravel",
-        "MySQL"
-      ],
+      "tech": ["Laravel", "MySQL"],
       "url": "",
       "featured": false,
       "description": {
@@ -520,11 +487,7 @@
         "en": "E-commerce",
         "ar": "تجارة إلكترونية"
       },
-      "tech": [
-        "React.js",
-        "Laravel",
-        "MySQL"
-      ],
+      "tech": ["React.js", "Laravel", "MySQL"],
       "url": "",
       "featured": false,
       "description": {
@@ -555,11 +518,7 @@
         "en": "Enterprise Tool",
         "ar": "أداة مؤسسية"
       },
-      "tech": [
-        "React.js",
-        "Laravel",
-        "MySQL"
-      ],
+      "tech": ["React.js", "Laravel", "MySQL"],
       "url": "",
       "featured": false,
       "description": {
@@ -590,13 +549,7 @@
         "en": "Tourism Platform",
         "ar": "منصة سياحية"
       },
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PHP",
-        "MySQL"
-      ],
+      "tech": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
       "url": "",
       "featured": false,
       "description": {
